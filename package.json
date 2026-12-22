@@ -27,7 +27,7 @@
   "devDependencies": {
     "bats": "1.13.0",
     "bats-assert": "2.2.4",
-    "bats-mock": "1.2.5",
+    "bats-mock": "2.0.0",
     "bats-support": "0.3.0",
     "brew-publish": "2.3.1"
   },
